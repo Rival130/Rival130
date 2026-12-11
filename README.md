@@ -1,3 +1,8 @@
+## About Me
+I'm an Informatics Engineering graduate with a strong interest in software development, IT infrastructure, and digital innovation. Based in Dili, Timor-Leste, I have hands-on experience in front-end development, IT support, and LAN/VLAN network installation.
+I contributed to the development of **RUFECT**, a dormitory management system, by designing and building its user interface using HTML, CSS, JavaScript, and Bootstrap.
+I'm passionate about continuous learning, solving real-world problems through technology, and contributing to Timor-Leste's digital transformation.
+
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/Rivaldo.Dedeus)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/rivaldo_assis_/)
