@@ -1,3 +1,8 @@
+<div align="center">
+<img width="100%" src="https://raw.githubusercontent.com/Amirzamani1l/Amirzamani1l/main/hero.svg" />
+<br/>
+</div>
+
 ## About Me
 I'm an Informatics Engineering graduate with a strong interest in software development, IT infrastructure, and digital innovation. Based in Dili, Timor-Leste, I have hands-on experience in front-end development, IT support, and LAN/VLAN network installation.
 I contributed to the development of **RUFECT**, a dormitory management system, by designing and building its user interface using HTML, CSS, JavaScript, and Bootstrap.
@@ -22,8 +27,12 @@ I'm passionate about continuous learning, solving real-world problems through te
 ### Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Rival130&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### Top Contributed
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/demo/bomberman-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/demo/bomberman.svg">
+    <img alt="bomberman contribution graph" src="assets/demo/bomberman.svg">
+</picture>
 
 ---
 [![](https://komarev.com/ghpvc/?username=Rival130&icon=0&color=0)](https://visitcount.itsvg.in)
