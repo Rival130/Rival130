@@ -1,3 +1,8 @@
+<div align="center">
+<img width="100%" src="https://raw.githubusercontent.com/Amirzamani1l/Amirzamani1l/main/hero.svg" />
+<br/>
+</div>
+
 ## About Me
 I'm an Informatics Engineering graduate with a strong interest in software development, IT infrastructure, and digital innovation. Based in Dili, Timor-Leste, I have hands-on experience in front-end development, IT support, and LAN/VLAN network installation.
 I contributed to the development of **RUFECT**, a dormitory management system, by designing and building its user interface using HTML, CSS, JavaScript, and Bootstrap.
