@@ -1,0 +1,32 @@
+{
+  "username": "Rival130",
+  "name": "RIVALDO",
+  "role": "Informatics Engineering graduate: front end, IT support, networks",
+  "location": "Dili, Timor-Leste",
+  "photo": "photo.png",
+  "photoCrop": { "left": 182, "top": 55, "size": 710 },
+  "about": [
+    { "message": "build: animated profile made of squares", "date": "Dec 2026" },
+    { "message": "feat: FECT auditorium booking app in PHP and MySQL", "date": "Dec 2026" },
+    { "message": "feat: inventory and stock app with Django", "date": "Dec 2026" },
+    { "message": "feat: UI for RUFECT, a dormitory management system", "date": "earlier" },
+    { "message": "init: join GitHub", "date": "Jun 2023" }
+  ],
+  "stack": ["Python", "JavaScript", "TypeScript", "PHP", "Java", "HTML5", "Bootstrap", "Django", "Laravel", "React", "Node.js", "MySQL", "MariaDB", "Git", "Figma", "Cisco"],
+  "projects": [
+    { "name": "AUDITORIUM-BOOKING-APP", "link": "https://github.com/Rival130/AUDITORIUM-BOOKING-APP", "description": "Book the FECT auditorium, with admin approval of events.", "language": "PHP", "tags": ["MySQL", "Bootstrap"] },
+    { "name": "INVENTORY-TCEL", "link": "https://github.com/Rival130/INVENTORY-TCEL", "description": "Stock management with search and filters by category and status.", "language": "Python", "tags": ["Django", "Inventory"] },
+    { "name": "Rival130", "link": "https://github.com/Rival130/Rival130", "description": "This profile: animated SVG cards rebuilt every day from GitHub data.", "language": "JavaScript", "tags": ["SVG", "Actions"] },
+    { "name": "All repositories", "link": "https://github.com/Rival130?tab=repositories", "description": "Everything else I have public on GitHub.", "language": "", "tags": ["GitHub"] }
+  ],
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/rivaldo_assis_/" },
+    { "label": "GitHub", "url": "https://github.com/Rival130" },
+    { "label": "Facebook", "url": "https://www.facebook.com/Rivaldo.Dedeus" },
+    { "label": "TikTok", "url": "https://www.tiktok.com/@valdodedeus1" }
+  ],
+  "colors": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "levels": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"], "portrait": ["#F7C6BF", "#F4A8A0", "#F08A80", "#E1141A", "#B90F15", "#7A080C", "#3A0406"] },
+    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "levels": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"], "portrait": ["#3D0A0E", "#6B0F15", "#9A1218", "#E1141A", "#FF5A5E", "#FF9B9D", "#FFDAD8"] }
+  }
+}
