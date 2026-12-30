@@ -11,12 +11,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: Commits 55, PRs 1, Issues 0, Stars 0, Repos 8"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats: Commits 60, PRs 1, Issues 0, Stars 0, Repos 8"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: HTML 76%, CSS 11%, PHP 6%, Python 4%, JavaScript 3%, Other 0%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="63 contributions in the past year. Current streak 2 days. Longest 2 days."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="68 contributions in the past year. Current streak 3 days. Longest 3 days."></picture>
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
 <p align="center">
 <a href="https://www.instagram.com/rivaldo_assis_/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="Instagram"></picture></a>
 <a href="https://github.com/Rival130"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="GitHub"></picture></a>
-<a href="https://www.facebook.com/share/1DqqLW12cD/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="23%" alt="Facebook"></picture></a>
+<a href="https://www.facebook.com/Rivaldo.Dedeus"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="23%" alt="Facebook"></picture></a>
 <a href="https://www.tiktok.com/@valdodedeus1"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" width="23%" alt="TikTok"></picture></a>
 </p>
 
